@@ -1,0 +1,27 @@
+program ojek
+kamus
+    jarak, tarif : integer
+algoritma
+    input(jarak)
+    tarif <- 0
+    if jarak >= 1 AND jarak <= 30 then
+        if jarak <= 5 then
+            tarif <- 10000
+        else
+            tarif <- 14000
+        endif
+    endif
+    output(tarif)
+endprogram
+
+program UAS
+kamus
+    t, h, k : integer
+algoritma
+    input(t, h, k)
+    if (h/t*100.0) >= 75 AND k >= 8 then
+        output("BOLEH UAS")
+    else
+        output("TIDAK BOLEH UAS")
+    endif
+endprogram
