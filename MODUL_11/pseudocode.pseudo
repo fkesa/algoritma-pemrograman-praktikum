@@ -1,0 +1,40 @@
+program jeniskendaraan
+kamus
+    jenis, kendaraan : string
+algoritma
+    input(jenis)
+    depend on jenis
+    "A":
+        kendaraan <- "Mobil"
+    "B":
+        kendaraan <- "Motor"
+    "C":
+        kendaraan <- "Sepeda"
+    "D":
+        kendaraan <- "Bus"
+    default:
+        kendaraan <- "Jenis kendaraan tidak tersedia"
+    end
+    output(kendaraan)
+endprogram
+
+program predikatnilai
+kamus
+    n : integer
+    nilai : string
+algoritma
+    input(n)
+    depend on
+    n >= 85 AND n <= 100:
+        nilai <- "A"
+    n >= 75 AND n <= 84:
+        nilai <- "B"
+    n >= 65 AND n <= 74:
+        nilai <- "C"
+    n >= 50 AND n <= 64:
+        nilai <- "D"
+    n >= 0 AND n <= 49:
+        nilai <- "E"
+    end
+    output(nilai)
+endprogram
