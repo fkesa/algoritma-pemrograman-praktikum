@@ -1,0 +1,3 @@
+[submodule "download_pdf_sharepoint"]
+	path = download_pdf_sharepoint
+	url = https://github.com/sh1nr4i/sharepoint-download
