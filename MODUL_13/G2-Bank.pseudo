@@ -1,0 +1,42 @@
+program main
+kamus
+    constant saldo_awal : integer <- 5000000
+    constant biaya_admin : integer <- 2500
+    kode_transaksi, nominal, saldo_akhir, transaksi_sukses, total_biaya_admin : integer
+algoritma
+    saldo_akhir <- saldo_awal
+    transaksi_sukses <- 0
+    total_biaya_admin <- 0
+    while kode_transaksi != 5 do
+        input(kode_transaksi, nominal)
+        depend on kode_transaksi
+        1:
+            output("Cek tunai berhasil")
+        2:
+            if saldo_akhir >= nominal then
+                output("Tarik tunai berhasil")
+                transaksi_sukses <- transaksi_sukses + 1
+                total_biaya_admin <- total_biaya_admin + biaya_admin
+                saldo_akhir <- saldo_akhir - (nominal + biaya_admin)
+            else
+                output("Saldo tidak mencukupi")
+            endif
+        3:
+            output("Setor tunai berhasil")
+            transaksi_sukses <- transaksi_sukses + 1
+            saldo_akhir <- saldo_akhir + nominal
+        4:
+            if saldo_akhir >= nominal then
+                output("Transfer berhasil")
+                transaksi_sukses <- transaksi_sukses + 1
+                total_biaya_admin <- total_biaya_admin + biaya_admin
+                saldo_akhir <- saldo_akhir - (nominal + biaya_admin)
+            else
+                output("Saldo tidak mencukupi")
+            endif
+        end
+    endwhile
+    output(saldo_akhir)
+    output(transaksi_sukses)
+    output(total_biaya_admin)
+endprogram

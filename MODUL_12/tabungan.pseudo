@@ -1,0 +1,16 @@
+program Tabungan
+kamus
+    target, setoran, total, hari : integer
+algoritma
+    input(target)
+    total <- 0
+    hari <- 0
+
+    while total < target do
+        input(setoran)
+        total <- total + setoran
+        hari <- hari + 1
+    endwhile
+
+    output(hari, total)
+endprogram

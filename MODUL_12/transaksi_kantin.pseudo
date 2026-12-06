@@ -1,0 +1,23 @@
+program TransaksiKantin
+kamus
+    constant BATAS_DISKON : integer <- 100000
+    harga, total, diskon, bayar, jumlah : integer
+algoritma
+    input(harga)
+    
+    total <- 0
+    jumlah <- 0
+    while harga != 0 do
+        total <- total + harga
+        jumlah <- jumlah + 1
+        input(harga)
+    endwhile
+    
+    diskon <- 0
+    if total >= BATAS_DISKON then
+        diskon <- total DIV 10
+    endif
+    bayar <- total - diskon
+
+    output(jumlah, total, bayar)
+endprogram

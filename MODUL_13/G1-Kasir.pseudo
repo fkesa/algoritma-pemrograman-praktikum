@@ -1,0 +1,18 @@
+program main
+kamus
+    status : string
+    pendapatan, jumlah_barang, total_pendapatan, total_barang, transaksi : integer
+algoritma
+    total_pendapatan <- 0
+    transaksi <- 0
+    while status != "T" do
+        input(pendapatan, jumlah_barang)
+        input(status)
+        total_pendapatan <- total_pendapatan + pendapatan * jumlah_barang
+        total_barang <- total_barang + jumlah_barang
+        transaksi <- transaksi + 1
+    endwhile
+    output(total_pendapatan)
+    output(transaksi)
+    output(total_barang)
+endprogram
